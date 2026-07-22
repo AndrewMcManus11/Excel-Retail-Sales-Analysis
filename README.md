@@ -1,16 +1,16 @@
 # Retail Sales & Commission Performance Model (Excel)
 
 ## Business Overview
-This project evaluates 1,000 retail transactions across three primary product lines (Electronics, Clothing, and Beauty). Using Microsoft Excel, raw transactional data was transformed into an interactive financial model and executive dashboard to calculate total sales revenue, analyze category performance, and evaluate multi-year commission structures.
+This project evaluates 1,000 retail transactions across three primary product lines (Electronics, Clothing, and Beauty). Using Microsoft Excel, raw transactional data was transformed into an interactive financial model and executive dashboard to calculate total sales revenue, analyse category performance, and evaluate multi-year commission structures.
 
 ---
 
 ## Advanced Excel Skills Applied
 * **Dynamic Formula Modeling:** Replaced static values with automated calculations for total revenue (`Quantity * Price`).
-* **Absolute Cell Referencing:** Utilized absolute references (`$M$3`) to dynamically calculate 2023 (1.5%) and 2024 (2.0%) sales commissions across all records.
+* **Absolute Cell Referencing:** Utilised absolute references (`$M$3`) to dynamically calculate 2023 (1.5%) and 2024 (2.0%) sales commissions across all records.
 * **Relational Lookups:** Implemented `VLOOKUP` across structured tables to extract specific transaction metrics.
 * **PivotTables & Interactive Slicers:** Built interactive PivotTables with dynamic slicers for Gender and Product Category, featuring `Report Connections` to sync multiple charts simultaneously.
-* **Data Visualization:** Designed executive-ready bar and trend charts with field buttons hidden, custom chart titles, and gridlines removed.
+* **Data Visualization:** Designed bar and trend charts with field buttons hidden, custom chart titles, and gridlines removed.
 
 ---
 
@@ -28,7 +28,7 @@ This project evaluates 1,000 retail transactions across three primary product li
 
 ---
 
-## 📁 Repository Structure
+## Repository Structure
 * `Retail Sales.xlsx` — Full Excel financial model and dynamic summary dashboard.
 * `Screenshot 2026-07-22 160155.png` — High-resolution screenshot of the executive dashboard.
 * `README.md` — Project documentation, methodology, and key business insights.
