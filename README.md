@@ -24,7 +24,7 @@ This project evaluates 1,000 retail transactions across three primary product li
 ---
 
 ## 📈 Executive Dashboard Preview
-![Executive Dashboard](Screenshot 2026-07-22 160155.png)
+![Executive Dashboard](Screenshot%202026-07-22%20160155.png)
 
 ---
 
